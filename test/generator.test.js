@@ -8,7 +8,7 @@ import {createServer} from 'node:net';
 import {build, parseArguments} from '../dist/scripts/build.js';
 import {createProject, createSiteManifest} from '../dist/scaffold/index.js';
 const root = path.resolve('.');
-// Overrides for this repository's own lint and coverage tools (eslint, c8); see PACKAGE_MANAGERS.md.
+// Overrides for this repository's own coverage tool (c8); see PACKAGE_MANAGERS.md.
 const REPOSITORY_ONLY_OVERRIDES = ['glob', 'minimatch'];
 // The fast loop runs `node --test` outside npm, so expose the locally installed Tailwind CLI the build spawns.
 process.env.PATH = [path.join(root, 'node_modules/.bin'), process.env.PATH].join(path.delimiter);
@@ -167,7 +167,7 @@ test('packaged project creator creates a strictly typed Tailwind and tagged-temp
     assert.equal(manifest.type, 'module');
     assert.equal(manifest.dependencies['white-label-mediator'], '5.0.2');
     assert.equal(manifest.dependencies['white-label-model'], '7.1.0');
-    assert.equal(manifest.dependencies['white-label-router'], '6.2.0');
+    assert.equal(manifest.dependencies['white-label-router'], '6.3.0');
     assert.equal(manifest.dependencies['white-label-view'], '8.0.0');
     assert.equal(manifest.allowScripts['white-label-view@8.0.0'], undefined);
     assert.equal(manifest.dependenciesMeta['white-label-view@8.0.0'], undefined);
@@ -176,8 +176,8 @@ test('packaged project creator creates a strictly typed Tailwind and tagged-temp
     assert.equal(manifest.dependencies.eta, undefined);
     assert.equal(manifest.devDependencies.bootstrap, undefined);
     assert.equal(manifest.devDependencies.sass, undefined);
-    assert.equal(manifest.devDependencies.tailwindcss, '4.3.3');
-    assert.equal(manifest.devDependencies['@tailwindcss/cli'], '4.3.3');
+    assert.equal(manifest.devDependencies.tailwindcss, '4.3.5');
+    assert.equal(manifest.devDependencies['@tailwindcss/cli'], '4.3.5');
     assert.equal(manifest.dependencies.react, undefined);
     assert.equal(manifest.dependencies.handlebars, undefined);
     assert.equal(manifest.engines.node, '^22.18.0 || >=24.11.0');
@@ -200,7 +200,7 @@ test('packaged project creator creates a strictly typed Tailwind and tagged-temp
     const css = await readFile(path.join(destination, '_deploy/release/development/assets/style/global.css'), 'utf8');
     // No page loads a global script, so the build must not emit an empty placeholder for one.
     await assert.rejects(access(path.join(destination, '_deploy/release/development/assets/script/global.compiled.js')), {code: 'ENOENT'});
-    assert.match(css, /tailwindcss v4\.3\.3/i);
+    assert.match(css, /tailwindcss v4\.3\.5/i);
     assert.match(css, /\.visually-hidden/);
     assert.match(css, /\.mx-auto/);
     assert.doesNotMatch(css, /Bootstrap\s+v5/);
