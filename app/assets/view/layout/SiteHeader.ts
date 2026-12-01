@@ -10,7 +10,7 @@ export default function SiteHeader() {
                     <a href="#packages">Packages</a>
                     <a href="#source">Source</a>
                     <a href="#start">Get started</a>
-                    <a href="https://github.com/bshack/white-label">GitHub</a>
+                    <a href="https://github.com/Shackelford-Creative/white-label">GitHub</a>
                 </nav>
             </div>
         </header>`;

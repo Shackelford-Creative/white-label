@@ -149,7 +149,7 @@ Also destroy a feature-owned Mediator when that event boundary leaves the applic
 
 The White Label demo repository contains a concrete Salesforce B2C Commerce / SFRA example using the same incremental boundary:
 
-- [SFCC / SFRA progressive enhancement recipe](https://github.com/bshack/white-label-demo-site/blob/main/docs/recipes/sfcc-sfra-progressive-enhancement.md)
+- [SFCC / SFRA progressive enhancement recipe](https://github.com/Shackelford-Creative/white-label-demo-site/blob/main/docs/recipes/sfcc-sfra-progressive-enhancement.md)
 - [Incremental JavaScript for server-rendered applications](https://whitelabeljs.org/guides/incremental-javascript-for-server-rendered-apps/)
 
 The same pattern applies to other server-rendered stacks: keep the server as the source of truth, then adopt only the client-side regions that need richer behavior.

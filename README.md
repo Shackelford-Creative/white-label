@@ -94,10 +94,10 @@ URL / user action
 
 These are responsibilities, not mandatory layers. Static content can stay a plain TypeScript function that returns tagged HTML. A feature that does not need routing does not need a router; a feature that only needs local state can use Model by itself.
 
-- [`white-label-router`](https://github.com/bshack/white-label-router) turns location into application intent.
-- [`white-label-mediator`](https://github.com/bshack/white-label-mediator) coordinates application events.
-- [`white-label-model`](https://github.com/bshack/white-label-model) owns observable state.
-- [`white-label-view`](https://github.com/bshack/white-label-view) owns rendering and DOM lifecycle.
+- [`white-label-router`](https://github.com/Shackelford-Creative/white-label-router) turns location into application intent.
+- [`white-label-mediator`](https://github.com/Shackelford-Creative/white-label-mediator) coordinates application events.
+- [`white-label-model`](https://github.com/Shackelford-Creative/white-label-model) owns observable state.
+- [`white-label-view`](https://github.com/Shackelford-Creative/white-label-view) owns rendering and DOM lifecycle.
 - `white-label-view/html` provides the first-party tagged-template helpers used by the generator.
 
 The goal is simple boundaries with explicit composition.
@@ -268,9 +268,9 @@ Generated projects also pin `@parcel/watcher` to 2.6.0 through npm, Yarn, and pn
 
 ## White Label ecosystem
 
-- [`white-label-model`](https://github.com/bshack/white-label-model) — observable state.
-- [`white-label-view`](https://github.com/bshack/white-label-view) — rendering, existing-DOM lifecycle, tagged HTML templates, server rendering, and a template-engine-agnostic contract.
-- [`white-label-mediator`](https://github.com/bshack/white-label-mediator) — application events.
-- [`white-label-router`](https://github.com/bshack/white-label-router) — progressive routing and URL state.
+- [`white-label-model`](https://github.com/Shackelford-Creative/white-label-model) — observable state.
+- [`white-label-view`](https://github.com/Shackelford-Creative/white-label-view) — rendering, existing-DOM lifecycle, tagged HTML templates, server rendering, and a template-engine-agnostic contract.
+- [`white-label-mediator`](https://github.com/Shackelford-Creative/white-label-mediator) — application events.
+- [`white-label-router`](https://github.com/Shackelford-Creative/white-label-router) — progressive routing and URL state.
 
 The generated project imports the real packages rather than reproducing their behavior locally. That makes it both an example and an ecosystem integration test.

@@ -2,10 +2,10 @@ import {html} from 'white-label-view/html';
 import CodeBlock, {syntax} from '../CodeBlock.js';
 
 const repositories = {
-    mediator: 'https://github.com/bshack/white-label-mediator',
-    model: 'https://github.com/bshack/white-label-model',
-    router: 'https://github.com/bshack/white-label-router',
-    view: 'https://github.com/bshack/white-label-view'
+    mediator: 'https://github.com/Shackelford-Creative/white-label-mediator',
+    model: 'https://github.com/Shackelford-Creative/white-label-model',
+    router: 'https://github.com/Shackelford-Creative/white-label-router',
+    view: 'https://github.com/Shackelford-Creative/white-label-view'
 };
 
 /** Section with a short code sample and documentation link for each White Label package. */

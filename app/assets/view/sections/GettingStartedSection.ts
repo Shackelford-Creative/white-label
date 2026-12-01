@@ -20,7 +20,7 @@ export default function GettingStartedSection() {
                         html`<span class="${syntax.type}">npm</span> test`,
                         html`<span class="${syntax.type}">npm</span> run build -- --version=<span class="${syntax.value}">local</span>`
                     ]})}
-                    <p><a href="https://github.com/bshack/white-label#readme">Read the complete generator documentation</a></p>
+                    <p><a href="https://github.com/Shackelford-Creative/white-label#readme">Read the complete generator documentation</a></p>
                 </div>
             </div>
         </section>`;

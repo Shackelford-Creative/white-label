@@ -16,7 +16,7 @@ export default function SourceGuideSection() {
                         <div><dt>Task application</dt><dd><code>app/assets/script/tasks/</code></dd></div>
                         <div><dt>Integration tests</dt><dd><code>test/site.test.js</code></dd></div>
                     </dl>
-                    <p><a href="https://github.com/bshack/white-label/tree/master/app">Browse the application source</a></p>
+                    <p><a href="https://github.com/Shackelford-Creative/white-label/tree/master/app">Browse the application source</a></p>
                 </div>
             </div>
         </section>`;
