@@ -1,8 +1,8 @@
 # White Label starter
 
-A static TypeScript site built from the White Label packages ([Model](https://github.com/bshack/white-label-model), [View](https://github.com/bshack/white-label-view), [Router](https://github.com/bshack/white-label-router), [Mediator](https://github.com/bshack/white-label-mediator)), with tagged HTML templates, Tailwind CSS 4, and esbuild. Pages are rendered to plain HTML at build time; browser JavaScript only adds interactivity on top. The starter makes no API or service calls.
+A static TypeScript site built from the White Label packages ([Model](https://github.com/Shackelford-Creative/white-label-model), [View](https://github.com/Shackelford-Creative/white-label-view), [Router](https://github.com/Shackelford-Creative/white-label-router), [Mediator](https://github.com/Shackelford-Creative/white-label-mediator)), with tagged HTML templates, Tailwind CSS 4, and esbuild. Pages are rendered to plain HTML at build time; browser JavaScript only adds interactivity on top. The starter makes no API or service calls.
 
-It was created by [`generator-white-label`](https://github.com/bshack/white-label). Nothing here depends on the generator after creation, so change anything you like.
+It was created by [`generator-white-label`](https://github.com/Shackelford-Creative/white-label). Nothing here depends on the generator after creation, so change anything you like.
 
 ## Quick start
 

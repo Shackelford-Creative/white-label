@@ -62,14 +62,17 @@
     "scaffolding",
     "white-label"
   ],
-  "author": "Bill Shackelford",
+  "author": {
+    "name": "Shackelford Creative, LLC",
+    "url": "https://github.com/Shackelford-Creative"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bshack/white-label.git"
+    "url": "git+https://github.com/Shackelford-Creative/white-label.git"
   },
   "bugs": {
-    "url": "https://github.com/bshack/white-label/issues"
+    "url": "https://github.com/Shackelford-Creative/white-label/issues"
   },
   "homepage": "https://whitelabeljs.org/docs/generator/",
   "devDependencies": {
