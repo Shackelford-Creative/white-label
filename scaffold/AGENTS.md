@@ -25,4 +25,4 @@ These instructions are more specific than the repository-root agent guide for fi
 
 ## Coordinated release dependency
 
-Generator 11 targets the exact published coordinated runtime versions: `white-label-mediator@5.0.2`, `white-label-model@7.1.0`, `white-label-router@6.2.0`, and `white-label-view@8.0.0`. Keep the release lockfile registry-based and regenerate it with the package manager when coordinated runtime versions change.
+Generator 11 targets the exact published coordinated runtime versions: `white-label-mediator@5.0.2`, `white-label-model@7.1.0`, `white-label-router@6.3.0`, and `white-label-view@8.0.0`. Keep the release lockfile registry-based and regenerate it with the package manager when coordinated runtime versions change.
