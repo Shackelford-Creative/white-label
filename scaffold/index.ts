@@ -129,19 +129,19 @@ export function createSiteManifest() {
         overrides: {'@parcel/watcher': '2.6.0'},
         resolutions: {'@parcel/watcher': '2.6.0'},
         devDependencies: {
-            '@tailwindcss/cli': '4.3.3',
-            '@types/node': '24.13.3',
-            'axe-core': '4.14.0',
+            '@tailwindcss/cli': '4.3.5',
+            '@types/node': '24.19.2',
+            'axe-core': '4.14.1',
             'esbuild': '0.28.2',
-            'html-validate': '11.16.2',
+            'html-validate': '11.21.1',
             'jsdom': '30.1.2',
-            'tailwindcss': '4.3.3',
+            'tailwindcss': '4.3.5',
             'typescript': '7.0.2'
         },
         dependencies: {
             'white-label-mediator': '5.0.2',
             'white-label-model': '7.1.0',
-            'white-label-router': '6.2.0',
+            'white-label-router': '6.3.0',
             'white-label-view': '8.0.0'
         }
     };
